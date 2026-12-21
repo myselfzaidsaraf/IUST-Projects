@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1797862998 source:c:\users\zaid\documents\programming projects\c projects\tower of hanoi\main.c
+	<stdio.h>
+	<stdlib.h>
+
